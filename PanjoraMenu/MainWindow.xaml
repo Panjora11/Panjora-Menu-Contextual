@@ -1,0 +1,45 @@
+﻿<Window x:Class="PanjoraMenuContextual.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Instalador - Panjora Menu Contextual" Height="380" Width="400"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+
+    <Border CornerRadius="8" Background="#1E1E1E">
+        <Grid>
+            <!-- Boton de cierre (Independiente del StackPanel para quedar siempre arriba a la derecha) -->
+            <Button Content="X" HorizontalAlignment="Right" VerticalAlignment="Top" Width="30" Height="30" Margin="0,10,10,0" Background="Transparent" Foreground="#FFFFFF" BorderThickness="0" FontSize="16" Click="BtnClose_Click"/>
+
+            <!-- Contenedor vertical principal centrado -->
+            <StackPanel Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20">
+                
+                <!-- Imagen del logo (Se mostrara si panjoralogo.png esta empaquetado como Resource) -->
+                <Image Source="pack://application:,,,/panjoralogo.png" Width="100" Height="100" Margin="0,10,0,10" Stretch="Uniform"/>
+
+                <!-- Titulo -->
+                <TextBlock Text="Instalador Panjora Menú Contextual" Foreground="#FFFFFF" FontSize="18" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,0,0,15" />
+                
+                <!-- Mensaje descriptivo -->
+                <TextBlock Text="¿Qué deseas hacer con la herramienta de utilidades locales en tu sistema?" Foreground="#B3B3B3" FontSize="14" TextWrapping="Wrap" TextAlignment="Center" Margin="0,0,0,25" />
+
+                <!-- Botones de accion -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Instalar" Width="120" Height="35" Margin="10,0,10,0" Background="#007ACC" Foreground="White" BorderThickness="0" FontWeight="Bold" FontSize="14" Click="BtnInstall_Click">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="4"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                    <Button Content="Desinstalar" Width="120" Height="35" Margin="10,0,10,0" Background="#A12626" Foreground="White" BorderThickness="0" FontWeight="Bold" FontSize="14" Click="BtnUninstall_Click">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="4"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
