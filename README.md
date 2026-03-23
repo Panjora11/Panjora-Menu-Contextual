@@ -4,6 +4,10 @@
 Panjora Menú Contextual es una solución integral diseñada para optimizar el flujo de trabajo de administradores de sistemas y entusiastas de la computación. Esta herramienta permite integrar un menú desplegable nativo en el escritorio de Windows (vía Shift + Clic Derecho), facilitando el acceso inmediato a un conjunto de herramientas de diagnóstico y gestión sin saturar el entorno gráfico del usuario.
 
 ---
+<p align="center">
+  <img src="tools/Icons/NOMBRE_DE_TU_IMAGEN.png" alt="Panjora Menu Preview" width="600">
+</p>
+---
 
 ## Características Principales
 
