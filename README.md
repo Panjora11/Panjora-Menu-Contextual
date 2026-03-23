@@ -5,7 +5,7 @@ Panjora Menú Contextual es una solución integral diseñada para optimizar el f
 
 ---
 <p align="center">
-  <img src="tools/Icons/NOMBRE_DE_TU_IMAGEN.png" alt="Panjora Menu Preview" width="600">
+  <img src="tools/Icons/Preview.png" alt="Panjora Menu Preview" width="600">
 </p>
 ---
 
